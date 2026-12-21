@@ -19,7 +19,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/better-sqlite3": "^9.6.0",
-    "@types/mailparser": "^3.9.0",
+    "@types/mailparser": "^3.10.0",
     "@types/node": "^26.6.6",
     "@types/nodemailer": "^8.0.2",
     "@types/smtp-server": "^3.5.13",
@@ -33,16 +33,16 @@
   },
   "dependencies": {
     "@fastify/rate-limit": "^11.3.0",
-    "@fastify/swagger": "^9.9.5",
+    "@fastify/swagger": "^9.10.0",
     "@fastify/swagger-ui": "^6.1.5",
     "better-sqlite3": "^13.2.0",
-    "fastify": "^5.12.8",
-    "mailparser": "^3.15.2",
+    "fastify": "^5.12.10",
+    "mailparser": "^3.15.5",
     "openid-client": "^6.9.1",
-    "re2js": "^2.10.0",
+    "re2js": "^2.11.0",
     "selfsigned": "^5.5.0",
     "sharp": "^0.35.6",
-    "smtp-server": "^3.21.9",
+    "smtp-server": "^3.22.0",
     "turndown": "^7.2.5"
   }
 }
